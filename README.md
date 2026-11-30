@@ -3,9 +3,9 @@
 -->
 
 <!-- BANNER -->
-<p align="center">
+<!-- <p align="center">
   <img src="./cover.svg" alt="cover" width="100%"/>
-</p>
+</p> -->
 
 <!-- GREETING -->
 <p align="center">

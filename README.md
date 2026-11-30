@@ -15,7 +15,7 @@
 <!-- TYPING SVG -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=17&duration=2500&pause=1200&color=7AA2F7&background=0D111700&center=true&vCenter=true&width=620&lines=Just+a+human+trying+to+center+a+div;99%25+TypeScript%2C+1%25+reading+Arch+Wiki;It+works+on+my+machine;Probably+breaking+something+right+now" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=17&duration=2500&pause=1200&color=7AA2F7&background=0D111700&center=true&vCenter=true&width=620&lines=Just+a+human+trying+to+center+a+div;It+works+on+my+machine;Probably+breaking+something+right+now" alt="Typing SVG" />
   </a>
 </p>
 
